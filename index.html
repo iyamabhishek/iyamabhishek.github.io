@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Abhishek Kumar</title>
-<meta name="description" content="Abhishek Kumar. Senior Applied Scientist at AWS AI. Research on LLM agents, agent evaluation, retrieval-augmented generation, reasoning, and dialogue.">
+<meta name="description" content="Abhishek Kumar. Senior Applied Scientist at AWS AI. Research on self-evolving agents, agent evaluation, RL post-training, and agent memory.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Newsreader:ital,opsz@0,6..72;1,6..72&display=swap" rel="stylesheet">
@@ -29,26 +29,30 @@
   <!-- ===== BIO ===== -->
   <section class="bio">
     <p>
-      I am a Senior Applied Scientist at AWS AI in New York, working at the intersection of
-      research and production on <strong>LLM agents and their evaluation</strong>. My recent work
-      spans agent evaluation (post-trained evaluator models,
-      <a href="https://strandsagents.com/docs/user-guide/evals-sdk/detectors/root_cause_analysis/">trace-level root-cause analysis</a>,
-      <a href="https://strandsagents.com/docs/user-guide/evals-sdk/simulators/user_simulation/">persona-conditioned user simulation</a>),
-      retrieval-augmented generation with adaptive memory, and LLM post-training
-      with reinforcement learning, much of it shipped in the open-source
-      <a href="https://strandsagents.com/">Strands Agents &amp; Evals SDKs</a> and
+      I am a Senior Applied Scientist at AWS AI in New York, where I work on
+      <strong>self-evolving agents</strong>, systems that improve from their own experience.
+      An agent can only improve from failures it can diagnose, so my work starts with evaluation.
+      I built the
+      <a href="https://strandsagents.com/docs/user-guide/evals-sdk/detectors/root_cause_analysis/">trace-level root-cause analysis</a> and
+      <a href="https://strandsagents.com/docs/user-guide/evals-sdk/simulators/user_simulation/">user simulator</a>
+      in the open-source <a href="https://strandsagents.com/">Strands Evals SDK</a>, which also ship in
       <a href="https://aws.amazon.com/bedrock/agentcore/">AWS Bedrock AgentCore</a>.
     </p>
     <p>
-      Earlier, I worked on large-scale LLM post-training and conversational AI at Amazon AGI and Alexa.
-      My academic background is in natural language processing: sentiment and emotion analysis,
-      multi-task learning, and multimodal question answering, with research internships at
-      Kyoto University, the University of Hamburg, IISc, and Universit&eacute; Paul Sabatier.
+      My recent research turns such measurements into training signals. Privileged Self-Practice
+      (ICLR 2027) trains multi-turn agents on retries guided by their own failed attempts, and
+      State-Aware RAG (Findings of ACL 2026) trains a working memory for multi-hop retrieval.
+      Earlier, FairGen (EMNLP 2025) turned a bias benchmark into a preference signal for diffusion models.
+    </p>
+    <p>
+      Before AWS AI, I worked on large-scale LLM post-training at Amazon AGI and on conversational AI
+      at Alexa. My research began in natural language processing at IIT Patna, with work on sentiment
+      and emotion analysis and research stints at Kyoto University, the University of Hamburg,
+      Universit&eacute; Paul Sabatier and IISc.
     </p>
     <p class="interests">
-      <strong>Research interests:</strong> LLM agents &amp; agent evaluation &middot;
-      retrieval &amp; memory &middot; reasoning &amp; planning &middot;
-      LLM post-training &amp; RL.
+      <strong>Research interests:</strong> Self-evolving agents &middot; agent evaluation &middot;
+      credit assignment in RL post-training &middot; agent memory.
     </p>
   </section>
 
@@ -121,7 +125,7 @@
       <div class="pub-body">
         <a class="pub-title" href="assets/papers/acl_2026.pdf">Reasoning with Memory: Adaptive Information Management for Retrieval-Augmented Generation</a>
         <div class="authors">Hieu Man, Ro-ee Tal, <strong>Abhishek Kumar</strong>, JJ Cho, Benjamin Hsu</div>
-        <div class="venue">ACL 2026</div>
+        <div class="venue">Findings of ACL 2026</div>
         <div class="summary">A trainable working-memory extractor that manages intermediate reasoning state for multi-hop RAG, trained with GRPO (a Path-Outcome Dual Reward) and Monte Carlo Tree Search inference.</div>
         <div class="pub-links">[<a href="assets/papers/acl_2026.pdf">Paper</a>]</div>
       </div>
